@@ -24,12 +24,12 @@ import { getFirestore, collection, doc, setDoc, onSnapshot, deleteDoc } from 'fi
 // PENTING: Jika Anda meng-hosting aplikasi ini di Vercel, 
 // ganti isi objek ini dengan Config dari akun Firebase Anda sendiri!
 const fallbackConfig = {
-  apiKey: "ISI_API_KEY_ANDA",
-  authDomain: "ISI_AUTH_DOMAIN_ANDA",
-  projectId: "ISI_PROJECT_ID_ANDA",
-  storageBucket: "ISI_STORAGE_BUCKET_ANDA",
-  messagingSenderId: "ISI_MESSAGING_SENDER_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyBy-NqpuZ8UfdIPyJXWOwADkKeYsM7u6dc",
+  authDomain: "link-affiliate-6be7b.firebaseapp.com",
+  projectId: "link-affiliate-6be7b",
+  storageBucket: "link-affiliate-6be7b.firebasestorage.app",
+  messagingSenderId: "545072917201",
+  appId: "1:545072917201:web:477f0144334a08045fb3f0"
 };
 
 const firebaseConfig = typeof __firebase_config !== 'undefined' 
